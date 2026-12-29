@@ -1,1 +1,1 @@
-Un exemple pour vérifier que tout marche. Tu peux le supprimer.
+Un exemple pour vérifier que tout marche. Tu peux supprimer ce dossier quand tu veux.
