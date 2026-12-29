@@ -1,0 +1,22 @@
+{
+  "mangas": [
+    {
+      "id": "34b2f1f600d00ec9",
+      "titre": "Exemple",
+      "couverture": "https://raw.githubusercontent.com/n1k-zy/ma-bibliotheque-synthetiq/HEAD/mangas/Exemple/couverture.jpg",
+      "resume": "Un exemple pour vérifier que tout marche. Tu peux le supprimer.",
+      "chapitres": [
+        {
+          "id": "24078c1707984bf7",
+          "titre": "Chapitre 1",
+          "numero": 1,
+          "date": "2026-12-29T22:34:32.987Z",
+          "pages": [
+            "https://raw.githubusercontent.com/n1k-zy/ma-bibliotheque-synthetiq/HEAD/mangas/Exemple/Chapitre%201/01.jpg",
+            "https://raw.githubusercontent.com/n1k-zy/ma-bibliotheque-synthetiq/HEAD/mangas/Exemple/Chapitre%201/02.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}
